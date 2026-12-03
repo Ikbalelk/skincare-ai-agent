@@ -54,7 +54,7 @@ La boucle agent (`src/lib/agent.ts`) exécute les appels d'outils, renvoie les r
 ## Démarrage
 
 ```bash
-git clone https://github.com/<ton-user>/skincare-ai-agent.git
+git clone https://github.com/Ikbalelk/skincare-ai-agent.git
 cd skincare-ai-agent
 npm install
 cp .env.example .env.local   # renseigner ANTHROPIC_API_KEY (et DATABASE_URL)
